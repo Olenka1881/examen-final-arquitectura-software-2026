@@ -1,0 +1,28 @@
+server:
+  port: ${PORT:8080}
+  forward-headers-strategy: framework
+  error:
+    include-message: never
+spring:
+  datasource:
+    url: ${JDBC_DATABASE_URL:jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:soporte}?sslmode=${DB_SSL:prefer}}
+    username: ${DB_USER:soporte}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 5
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  jackson:
+    deserialization:
+      fail-on-unknown-properties: true
+  thymeleaf:
+    cache: true
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+app:
+  seed: ${APP_SEED:true}

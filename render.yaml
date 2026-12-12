@@ -1,0 +1,34 @@
+databases:
+  - name: olenka-ef-db
+    databaseName: soporte
+    user: soporte
+    plan: free
+    region: oregon
+    postgresMajorVersion: "17"
+services:
+  - type: web
+    name: olenka-ef-soporte
+    runtime: docker
+    plan: free
+    region: oregon
+    rootDir: 01_Proyecto
+    healthCheckPath: /actuator/health
+    envVars:
+      - key: DB_HOST
+        fromDatabase:
+          name: olenka-ef-db
+          property: host
+      - key: DB_NAME
+        fromDatabase:
+          name: olenka-ef-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: olenka-ef-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: olenka-ef-db
+          property: password
+      - key: APP_SEED
+        value: "true"

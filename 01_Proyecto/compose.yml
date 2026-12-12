@@ -1,0 +1,31 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: soporte
+      POSTGRES_USER: soporte
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Configure DB_PASSWORD en .env}
+    ports:
+      - "127.0.0.1:5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U soporte -d soporte"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  web:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      DB_HOST: db
+      DB_NAME: soporte
+      DB_USER: soporte
+      DB_PASSWORD: ${DB_PASSWORD}
+      APP_SEED: "true"
+    depends_on:
+      db:
+        condition: service_healthy
+volumes:
+  pgdata:
