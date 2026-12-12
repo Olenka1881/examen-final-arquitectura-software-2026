@@ -77,3 +77,7 @@ No existe edición o borrado general de solicitudes: se conserva toda su trazabi
 
 `01_Proyecto/`, `02_BaseDatos/`, `03_Diagramas/`, `04_Pruebas/`, `05_Hosting/`, `06_Informe.pdf`, `07_UsoIA.pdf`, `README.md` y render.yaml.
 El ZIP excluye herramientas descargadas, secretos y .git. Incluye el JAR compilado y las fuentes; las pruebas de integración necesitan PostgreSQL.
+
+## Documentación ilustrada
+
+06_Informe.pdf contiene capturas comentadas junto a cada ejercicio. 04_Pruebas/Evidencias_visuales.pdf reúne las figuras y los UML; 04_Pruebas/Capturas conserva las imágenes originales y su índice con fuentes. Incluye dashboard, CRUD, formulario, costos, estados, filtros, JUnit, API, rollback, hosting y persistencia tras reinicio.

@@ -1,0 +1,119 @@
+[
+  {
+    "figura": 1,
+    "ejercicio": 1,
+    "titulo": "Cálculo de costos y desglose en la aplicación",
+    "imagen_original": "04_Pruebas/Capturas/19_desglose_historial_escritorio.jpg",
+    "fuente": "https://olenka-ef-soporte.onrender.com/solicitudes/61",
+    "partes": 2,
+    "sha256": "ce554d5ed024fcde32cad1a454fce198572c778f2bb9af025b36ea0c3b6accfa"
+  },
+  {
+    "figura": 2,
+    "ejercicio": 1,
+    "titulo": "Resultados JUnit: cálculo, estados e integración",
+    "imagen_original": "04_Pruebas/Capturas/09_junit_resumen.jpg",
+    "fuente": "TEST-*.xml, Reporte_JUnit.html y CalculadoraTest.java",
+    "partes": 1,
+    "sha256": "96b8bc15514a9bf5f129884eedc2a72292a9fd3ef5d0829ccbe2c244e0b455cf"
+  },
+  {
+    "figura": 3,
+    "ejercicio": 2,
+    "titulo": "State: solicitud resuelta e historial de atención",
+    "imagen_original": "04_Pruebas/Capturas/20_terminal_historial_escritorio.jpg",
+    "fuente": "https://olenka-ef-soporte.onrender.com/solicitudes/50",
+    "partes": 2,
+    "sha256": "9bef5b6d4d1881e16e4374740899b5c51c0826504a84831f1e1175a9bbdac052"
+  },
+  {
+    "figura": 4,
+    "ejercicio": 3,
+    "titulo": "Dashboard dinámico: cifras y carga por técnico",
+    "imagen_original": "04_Pruebas/Capturas/14_dashboard_escritorio.jpg",
+    "fuente": "https://olenka-ef-soporte.onrender.com/ y /api/dashboard",
+    "partes": 2,
+    "sha256": "82e6224a87bb5d4f034fedf2a077659ca46e44a76d3bc3c35615b909bde2a02c"
+  },
+  {
+    "figura": 5,
+    "ejercicio": 3,
+    "titulo": "CRUD de clientes: registro y mantenimiento",
+    "imagen_original": "04_Pruebas/Capturas/15_clientes_escritorio.jpg",
+    "fuente": "https://olenka-ef-soporte.onrender.com/clientes",
+    "partes": 1,
+    "sha256": "a3cf865535c14149d62741a79743994e3a5e21deaa62770b23d332954de1f5e5"
+  },
+  {
+    "figura": 6,
+    "ejercicio": 3,
+    "titulo": "CRUD de técnicos: especialidad y disponibilidad",
+    "imagen_original": "04_Pruebas/Capturas/16_tecnicos_escritorio.jpg",
+    "fuente": "https://olenka-ef-soporte.onrender.com/tecnicos",
+    "partes": 1,
+    "sha256": "7324ba378507efd31fe06cfb92eed0ecb2d814d356cf2da2ebb57807a9f5a26a"
+  },
+  {
+    "figura": 7,
+    "ejercicio": 3,
+    "titulo": "Registro de solicitudes: datos permitidos",
+    "imagen_original": "04_Pruebas/Capturas/18_registro_escritorio.jpg",
+    "fuente": "https://olenka-ef-soporte.onrender.com/solicitudes/nueva",
+    "partes": 2,
+    "sha256": "de640a8e41a18069abc3bb7c3cc260e3fa5f44c965a084d278a57e995b153752"
+  },
+  {
+    "figura": 8,
+    "ejercicio": 3,
+    "titulo": "Listado de solicitudes y paginación de diez registros",
+    "imagen_original": "04_Pruebas/Capturas/17_solicitudes_escritorio.jpg",
+    "fuente": "https://olenka-ef-soporte.onrender.com/solicitudes",
+    "partes": 2,
+    "sha256": "94dff50b68704cec9027ff9d6b3f7bfefeeed41be8be10334eafbc6c0c2126da"
+  },
+  {
+    "figura": 9,
+    "ejercicio": 3,
+    "titulo": "Filtros combinados: estado, prioridad, técnico y cliente",
+    "imagen_original": "04_Pruebas/Capturas/21_filtros_escritorio.jpg",
+    "fuente": "/solicitudes?estado=ASIGNADA&prioridad=CRITICA&tecnicoId=1&clienteId=1",
+    "partes": 2,
+    "sha256": "376dfc534cfe15d81dd9ee09c5796e0de73dbe02e716dc2e301e5db73a85e8d2"
+  },
+  {
+    "figura": 10,
+    "ejercicio": 3,
+    "titulo": "Rollback, concurrencia y validaciones del servidor",
+    "imagen_original": "04_Pruebas/Capturas/12_transacciones_rollback.jpg",
+    "fuente": "Reporte_Transacciones.html, IntegrationTest.java y TEST-pe.edu.upsjb.soporte.ejercicio03.IntegrationTest.xml",
+    "partes": 2,
+    "sha256": "582b012e3f88d81c0cb32b8d96a6658c1bdb66c7b9325f241282e32dd843d89e"
+  },
+  {
+    "figura": 11,
+    "ejercicio": 4,
+    "titulo": "API REST pública: respuestas reales e idempotencia",
+    "imagen_original": "04_Pruebas/Capturas/11_api_postman_resultados.jpg",
+    "fuente": "Reporte_API.html, Newman_produccion.json y EF.postman_collection.json",
+    "partes": 3,
+    "sha256": "771414ba0bdabd27b8a0ae530e1ae8f50b7440acd4179fd625ded65d20a265ac"
+  },
+  {
+    "figura": 12,
+    "ejercicio": 4,
+    "titulo": "Hosting Java activo: Render, commit y URL pública",
+    "imagen_original": "05_Hosting/04_Despliegue_Render.png",
+    "fuente": "Render Dashboard del servicio srv-dceqcuek1f9s73b5ogug",
+    "partes": 1,
+    "sha256": "8f6c03d9a0f8589322183c46293fa61294785abcc7ca538f1dcf0bf20f8b2b2c"
+  },
+  {
+    "figura": 13,
+    "ejercicio": 4,
+    "titulo": "Persistencia e idempotencia después de reiniciar",
+    "imagen_original": "04_Pruebas/Capturas/13_persistencia_reinicio.jpg",
+    "fuente": "Reporte_Reinicio.html; Persistencia_antes_reinicio.json; Persistencia_despues_reinicio.json; Idempotencia_tras_reinicio.json",
+    "partes": 2,
+    "sha256": "dd2cd1126b6ffde66975f9c6568cc44648bdefb29ae8ec6f4c13c7efab385af6"
+  }
+]
