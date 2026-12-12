@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-12-12T20:12:48.168191+00:00",
+  "baseUrl": "https://olenka-ef-soporte.onrender.com",
+  "solicitud": {
+    "id": 61,
+    "codigo": "SOL-67854234-c8a5-469b-98b7-6cce5d118da5",
+    "clienteId": 1,
+    "cliente": "Ana Torres",
+    "tecnicoId": 1,
+    "tecnico": "Lucia Perez",
+    "tipo": "SOFTWARE",
+    "equipos": 3,
+    "prioridad": "CRITICA",
+    "costoTotal": 223.9,
+    "estado": "ASIGNADA",
+    "fechaRegistro": "2026-12-12T20:09:57.701452Z",
+    "version": 1,
+    "desglose": {
+      "tarifaEquipos": 180,
+      "descuentoVolumen": 18.0,
+      "descuentoCorporativo": 8.1,
+      "recargoUrgencia": 70,
+      "total": 223.9
+    }
+  },
+  "historial": [
+    {
+      "id": "0c394783-99a5-4ffc-a9f7-06a86795995f",
+      "solicitudId": 61,
+      "estadoAnterior": null,
+      "estadoNuevo": "REGISTRADA",
+      "detalle": "Registro inicial",
+      "fechaCambio": "2026-12-12T20:09:57.701452Z",
+      "version": 0
+    },
+    {
+      "id": "49ba64c7-375b-411e-b677-b4ec777d7c1e",
+      "solicitudId": 61,
+      "estadoAnterior": "REGISTRADA",
+      "estadoNuevo": "ASIGNADA",
+      "detalle": "Técnico asignado: 1",
+      "fechaCambio": "2026-12-12T20:10:01.302042Z",
+      "version": 1
+    }
+  ],
+  "dashboard": {
+    "total": 61,
+    "porEstado": {
+      "REGISTRADA": 10,
+      "ASIGNADA": 11,
+      "EN_ATENCION": 10,
+      "EN_ESPERA": 10,
+      "RESUELTA": 10,
+      "CANCELADA": 10
+    },
+    "urgentesCriticasAbiertas": 27,
+    "ingresosResueltas": 4172.55,
+    "cargaPorTecnico": [
+      {
+        "tecnicoId": 1,
+        "tecnico": "Lucia Perez",
+        "solicitudes": 6
+      },
+      {
+        "tecnicoId": 2,
+        "tecnico": "Marco Rios",
+        "solicitudes": 5
+      },
+      {
+        "tecnicoId": 3,
+        "tecnico": "Nora Campos",
+        "solicitudes": 10
+      },
+      {
+        "tecnicoId": 4,
+        "tecnico": "Oscar Ruiz",
+        "solicitudes": 5
+      },
+      {
+        "tecnicoId": 5,
+        "tecnico": "Paola Luna",
+        "solicitudes": 5
+      },
+      {
+        "tecnicoId": 6,
+        "tecnico": "Rene Silva",
+        "solicitudes": 0
+      }
+    ]
+  }
+}

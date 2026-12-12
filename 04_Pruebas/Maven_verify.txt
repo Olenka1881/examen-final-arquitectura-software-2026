@@ -1,0 +1,115 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< pe.edu.upsjb:soporte >------------------------
+[INFO] Building Mesa de soporte 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ soporte ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 11 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ soporte ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ soporte ---
+[INFO] skip non existing resourceDirectory C:\Users\olenk\OneDrive\Escritorio\EXAMEN\MU�OZ_CASTRO_OLENKA_EF\01_Proyecto\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ soporte ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ soporte ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running pe.edu.upsjb.soporte.ejercicio01.CalculadoraTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.145 s -- in pe.edu.upsjb.soporte.ejercicio01.CalculadoraTest
+[INFO] Running pe.edu.upsjb.soporte.ejercicio02.WorkflowTest
+[INFO] Tests run: 14, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.115 s -- in pe.edu.upsjb.soporte.ejercicio02.WorkflowTest
+[INFO] Running pe.edu.upsjb.soporte.ejercicio03.IntegrationTest
+15:08:22.025 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [pe.edu.upsjb.soporte.ejercicio03.IntegrationTest]: IntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+15:08:22.160 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration pe.edu.upsjb.soporte.SoporteApplication for test class pe.edu.upsjb.soporte.ejercicio03.IntegrationTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.9)
+
+2026-12-12T15:08:22.711-05:00  INFO 19360 --- [           main] p.e.u.s.ejercicio03.IntegrationTest      : Starting IntegrationTest using Java 21.0.13.1 with PID 19360 (started by olenk in C:\Users\olenk\OneDrive\Escritorio\EXAMEN\MU�OZ_CASTRO_OLENKA_EF\01_Proyecto)
+2026-12-12T15:08:22.712-05:00  INFO 19360 --- [           main] p.e.u.s.ejercicio03.IntegrationTest      : No active profile set, falling back to 1 default profile: "default"
+2026-12-12T15:08:24.016-05:00  INFO 19360 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-12T15:08:24.107-05:00  INFO 19360 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 79 ms. Found 5 JPA repository interfaces.
+2026-12-12T15:08:25.024-05:00  INFO 19360 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-12T15:08:25.146-05:00  INFO 19360 --- [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2a667f44
+2026-12-12T15:08:25.149-05:00  INFO 19360 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-12T15:08:25.186-05:00  INFO 19360 --- [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:55432/soporte_test (PostgreSQL 17.2)
+2026-12-12T15:08:25.254-05:00  INFO 19360 --- [           main] o.f.core.internal.command.DbValidate     : Successfully validated 1 migration (execution time 00:00.039s)
+2026-12-12T15:08:25.429-05:00  INFO 19360 --- [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 1
+2026-12-12T15:08:25.433-05:00  INFO 19360 --- [           main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-12-12T15:08:25.624-05:00  INFO 19360 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-12T15:08:25.689-05:00  INFO 19360 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.39.Final
+2026-12-12T15:08:25.723-05:00  INFO 19360 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-12T15:08:26.047-05:00  INFO 19360 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-12T15:08:26.142-05:00  INFO 19360 --- [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 17.2
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-12T15:08:27.334-05:00  INFO 19360 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-12T15:08:27.378-05:00  INFO 19360 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-12T15:08:27.819-05:00  INFO 19360 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\olenk\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-12-12T15:08:31.623-05:00  INFO 19360 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-12-12T15:08:31.623-05:00  INFO 19360 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-12-12T15:08:31.640-05:00  INFO 19360 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-12T15:08:31.662-05:00  INFO 19360 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 38 ms
+2026-12-12T15:08:31.804-05:00  INFO 19360 --- [           main] p.e.u.s.ejercicio03.IntegrationTest      : Started IntegrationTest in 9.494 seconds (process running for 10.896)
+demo@example.com: Solicitud 1: REGISTRADA ? ASIGNADA | evento 207da8cd-9042-4d0c-8444-962cf5bb3ae0
+demo@example.com: Solicitud 1: REGISTRADA ? ASIGNADA | evento 4c09f140-f888-4db4-9d69-732d24c9e628
+demo@example.com: Solicitud 1: ASIGNADA ? EN_ATENCION | evento 614612ef-4d4c-4a0f-929a-385d083908c5
+demo@example.com: Solicitud 1: EN_ATENCION ? RESUELTA | evento d6897bb4-1bdb-473d-844c-6e702baa5c7a
+demo@example.com: Solicitud 1: REGISTRADA ? ASIGNADA | evento 1e39d933-a2ea-46ce-8572-37936c8e1a09
+demo@example.com: Solicitud 2: REGISTRADA ? ASIGNADA | evento f526b566-a991-49c5-a114-34d39b3a81a2
+demo@example.com: Solicitud 1: REGISTRADA ? ASIGNADA | evento c388ec93-55f4-4413-9481-bc597dba01d2
+2026-12-12T15:08:34.422-05:00  WARN 19360 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23514
+2026-12-12T15:08:34.422-05:00 ERROR 19360 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: new row for relation "historial_estados" violates check constraint "prueba_rollback"
+  Detail: Failing row contains (c80d259e-9ec5-45c0-a9c9-cd11c9d4ecdb, 1, REGISTRADA, CANCELADA, FORZAR_ROLLBACK, 2026-12-12 15:08:34.405167-05, 1).
+demo@example.com: Solicitud 1: REGISTRADA ? ASIGNADA | evento 639337d0-f0c2-4938-bceb-336cc705c608
+demo@example.com: Solicitud 1: REGISTRADA ? ASIGNADA | evento c7b5ffa0-5fe2-4151-b8fe-22d7b196032e
+demo@example.com: Solicitud 1: REGISTRADA ? ASIGNADA | evento 662c3c89-1d9d-471c-9a24-6301f74f372d
+demo@example.com: Solicitud 1: ASIGNADA ? EN_ATENCION | evento f6f992f4-f7bc-45bd-9376-2a6617b3e596
+demo@example.com: Solicitud 1: EN_ATENCION ? EN_ESPERA | evento d1aec9ef-13e1-46fe-94b1-eddbcdb695b8
+demo@example.com: Solicitud 1: EN_ESPERA ? EN_ATENCION | evento 3cd095b6-02df-4acd-9123-10083da6382e
+demo@example.com: Solicitud 1: EN_ATENCION ? RESUELTA | evento 4c514fd0-2e87-4a00-8367-1b459f97d66a
+[INFO] Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.23 s -- in pe.edu.upsjb.soporte.ejercicio03.IntegrationTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 45, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ soporte ---
+[INFO] 
+[INFO] --- spring-boot:3.5.9:repackage (repackage) @ soporte ---
+[INFO] Replacing main artifact C:\Users\olenk\OneDrive\Escritorio\EXAMEN\MU�OZ_CASTRO_OLENKA_EF\01_Proyecto\target\soporte-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to C:\Users\olenk\OneDrive\Escritorio\EXAMEN\MU�OZ_CASTRO_OLENKA_EF\01_Proyecto\target\soporte-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  18.533 s
+[INFO] Finished at: 2026-12-12T15:08:37-05:00
+[INFO] ------------------------------------------------------------------------

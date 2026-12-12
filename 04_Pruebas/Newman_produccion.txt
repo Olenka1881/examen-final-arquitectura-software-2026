@@ -1,0 +1,89 @@
+(node:17640) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+newman
+
+EF Olenka - API y MVC
+
+→ 01 - Clientes disponibles
+  GET https://olenka-ef-soporte.onrender.com/api/clientes [200 OK, 1.63kB, 1745ms]
+  √  HTTP 200
+
+→ 02 - Técnico compatible activo
+  GET https://olenka-ef-soporte.onrender.com/api/tecnicos [200 OK, 776B, 275ms]
+  √  HTTP 200
+
+→ 03 - Creación válida
+  POST https://olenka-ef-soporte.onrender.com/api/solicitudes [201 Created, 766B, 3.1s]
+  √  HTTP 201
+  √  Costo calculado y estado inicial
+
+→ 04 - Misma clave mismo contenido
+  POST https://olenka-ef-soporte.onrender.com/api/solicitudes [200 OK, 758B, 402ms]
+  √  HTTP 200
+  √  Mismo ID
+
+→ 05 - Misma clave otro contenido
+  POST https://olenka-ef-soporte.onrender.com/api/solicitudes [409 Conflict, 475B, 540ms]
+  √  HTTP 409
+
+→ 06 - Cantidad inválida
+  POST https://olenka-ef-soporte.onrender.com/api/solicitudes [400 Bad Request, 495B, 369ms]
+  √  HTTP 400
+
+→ 07 - ID inexistente
+  GET https://olenka-ef-soporte.onrender.com/api/solicitudes/999999999 [404 Not Found, 460B, 239ms]
+  √  HTTP 404
+  √  Error normalizado
+
+→ 08 - Transición válida
+  PATCH https://olenka-ef-soporte.onrender.com/api/solicitudes/61/estado [200 OK, 762B, 691ms]
+  √  HTTP 200
+  √  Asignada versión 1
+
+→ 09 - Salto inválido
+  PATCH https://olenka-ef-soporte.onrender.com/api/solicitudes/61/estado [409 Conflict, 481B, 401ms]
+  √  HTTP 409
+
+→ 10 - Versión obsoleta
+  PATCH https://olenka-ef-soporte.onrender.com/api/solicitudes/61/estado [409 Conflict, 479B, 408ms]
+  √  HTTP 409
+
+→ 11 - Filtros combinados y paginación
+  GET https://olenka-ef-soporte.onrender.com/api/solicitudes?estado=ASIGNADA&prioridad=CRITICA&clienteId=1&tecnicoId=1&page=0&size=10 [200 OK, 830B, 820ms]
+  √  HTTP 200
+  √  Todos cumplen filtros
+
+→ 12 - Historial sin eventos rechazados
+  GET https://olenka-ef-soporte.onrender.com/api/solicitudes/61/historial [200 OK, 757B, 313ms]
+  √  HTTP 200
+  √  Registro y una sola transición
+
+→ 13 - Dashboard
+  GET https://olenka-ef-soporte.onrender.com/api/dashboard [200 OK, 880B, 745ms]
+  √  HTTP 200
+  √  Indicadores dinámicos
+
+→ 14 - Registro API visible en la web
+  GET https://olenka-ef-soporte.onrender.com/solicitudes/61 [200 OK, 2.46kB, 917ms]
+  √  HTTP 200
+  √  Registro visible en Thymeleaf
+
+┌─────────────────────────┬────────────────────┬────────────────────┐
+│                         │           executed │             failed │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              iterations │                  1 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│                requests │                 14 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│            test-scripts │                 14 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│      prerequest-scripts │                  0 │                  0 │
+├─────────────────────────┼────────────────────┼────────────────────┤
+│              assertions │                 22 │                  0 │
+├─────────────────────────┴────────────────────┴────────────────────┤
+│ total run duration: 12.2s                                         │
+├───────────────────────────────────────────────────────────────────┤
+│ total data received: 7.01kB (approx)                              │
+├───────────────────────────────────────────────────────────────────┤
+│ average response time: 786ms [min: 239ms, max: 3.1s, s.d.: 753ms] │
+└───────────────────────────────────────────────────────────────────┘

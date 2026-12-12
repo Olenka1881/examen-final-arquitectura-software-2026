@@ -1,0 +1,308 @@
+Window: "olenka-ef-soporte ・ Web Service ・ Render Dashboard - Google Chrome", App: chrome.exe.
+	0 window (ventana) olenka-ef-soporte ・ Web Service ・ Render Dashboard - Google Chrome Secondary Actions: Raise
+		1 pane (panel) (disabled)
+		2 pane (región) olenka-ef-soporte ・ Web Service ・ Render Dashboard - Google Chrome
+			3 pane (región)
+				4 pane (región)
+					5 pane (región)
+						6 button (botón) Minimizar ID: view_1
+						7 button (botón) Maximizar ID: view_2
+						8 button (botón) Cerrar ID: view_4
+					9 pane (región)
+						10 pane (región)
+							11 toolbar (barra de herramientas) ID: view_1000
+								12 button (botón) Atrás ID: view_1001
+								13 button (botón) (disabled) Adelante ID: view_1002
+								14 button (botón) Volver a cargar ID: view_1003
+								15 group (grupo)
+									16 button (botón) Ver la información del sitio ID: view_1011
+									17 text field (editar) (settable, string) Barra de direcciones y de búsqueda Description: Pregúntale a Google o escribe una URL Value: dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug ID: view_1012
+									18 pane (región)
+										19 button (botón) Zoom: 75%
+										20 button (botón) Instalar Render
+										21 button (botón) Agregar esta pestaña a favoritos
+								22 pane (región)
+									23 button (botón) Extensiones ID: view_1006
+								24 pane (región)
+								25 pane (región)
+									26 button (botón) Descargas
+								27 button (botón) Pregúntale a Gemini
+								28 button (botón) Olenka ID: view_1018
+								29 button (botón) Chrome ID: view_1007
+							30 toolbar (barra de herramientas) Favoritos ID: view_1025
+								31 toolbar (barra de herramientas) Grupos de pestañas guardados
+									32 button (botón) Grupos de pestañas
+						33 pane (región)
+							34 pane (región)
+								35 pane (región)
+								1148 document (documento) olenka-ef-soporte ・ Web Service ・ Render Dashboard Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug ID: RootWebArea
+									1149 group (grupo)
+										1150 group (grupo) ID: root
+											1151 group (banner)
+												1152 hyperlink (vínculo) Render Value: https://dashboard.render.com/
+													1153 image (gráfico) Render
+												1154 button (botón) O Olenka's workspace ID: menu-_r_6_
+												1155 group (navegación) Breadcrumbs
+													1156 list (lista)
+														1157 list item (elemento de lista) Projects
+															1158 hyperlink (vínculo) Projects Value: https://dashboard.render.com/
+														1159 list item (elemento de lista) olenka-ef-soporteole…
+															1160 button (botón) Switch Service ID: menu-_r_15_
+														1161 list item (elemento de lista) Deploys
+															1162 hyperlink (vínculo) Deploys Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys
+															1163 button (botón) Switch page ID: menu-_r_17_
+												1164 button (botón) Search CTRL + K
+												1165 button (botón) New ID: menu-_r_8_
+												1166 button (botón) Upgrade ID: menu-_r_10_
+												1167 button (botón) Help ID: menu-_r_a_
+													1168 image (gráfico) Help
+												1169 button (botón) Account menu ID: menu-_r_c_
+											1170 group (navegación)
+												1171 thumb (miniatura) Resize sidebar Value: 294
+												1172 hyperlink (vínculo) Dashboard Value: https://dashboard.render.com/
+												1173 text (texto) olenka-ef-soporte
+												1174 list (lista)
+													1175 list item (elemento de lista) Deploys
+														1176 hyperlink (vínculo) Deploys Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys
+													1177 list item (elemento de lista) Settings
+														1178 hyperlink (vínculo) Settings Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/settings
+												1179 text (texto) MONITOR
+												1180 list (lista) MONITOR
+													1181 list item (elemento de lista) Events
+														1182 hyperlink (vínculo) Events Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/events
+													1183 list item (elemento de lista) Logs
+														1184 hyperlink (vínculo) Logs Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/logs
+													1185 list item (elemento de lista) Metrics
+														1186 hyperlink (vínculo) Metrics Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/metrics
+												1187 text (texto) MANAGE
+												1188 list (lista) MANAGE
+													1189 list item (elemento de lista) Compute
+														1190 hyperlink (vínculo) Compute Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/compute
+													1191 list item (elemento de lista) Environment
+														1192 hyperlink (vínculo) Environment Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/env
+													1193 list item (elemento de lista) Shell
+														1194 hyperlink (vínculo) Shell Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/shell
+															1195 group (grupo)
+																1196 status bar (estado)
+													1197 list item (elemento de lista) Previews
+														1198 hyperlink (vínculo) Previews Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/previews
+													1199 list item (elemento de lista) Disk
+														1200 hyperlink (vínculo) Disk Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/disks
+															1201 group (grupo)
+																1202 status bar (estado)
+													1203 list item (elemento de lista) One-Off Jobs
+														1204 hyperlink (vínculo) One-Off Jobs Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/jobs
+															1205 group (grupo)
+																1206 status bar (estado)
+												1207 group (pie de página de la sección)
+													1208 group (región) Promotions
+														1209 group (grupo)
+															1210 text (texto) 2
+															1211 text (texto) /
+															1212 text (texto) 2
+														1213 group (grupo) Choose a promo
+															1214 button (botón) Show promo 1: Workflows are now GA
+															1215 button (botón) Show promo 2: Introducing Sandboxes
+														1216 button (botón) Previous promo
+														1217 button (botón) (disabled) Next promo
+														1218 button (botón) Dismiss promo
+														1219 group (artículo) Introducing Sandboxes
+															1220 text (título) Introducing Sandboxes
+															1221 text (texto) An isolated computer for every agent, with state that persists.
+															1222 button (botón) Try Sandboxes
+																1223 image (gráfico)
+													1224 list (lista) Footer navigation ID: footer-nav-items
+														1225 list item (elemento de lista) Changelog
+															1226 hyperlink (vínculo) Changelog Value: https://render.com/changelog
+													1227 hyperlink (vínculo) Status Value: https://status.render.com/
+													1228 button (botón) Collapse
+											1229 group (encabezado)
+												1230 text (texto) WEB SERVICE
+												1231 text (título) olenka-ef-soporte Docker Free Upgrade your instance Blueprint managed
+													1232 hyperlink (vínculo) Free Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/compute
+													1233 hyperlink (vínculo) Upgrade your instance Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/compute
+														1234 image (gráfico)
+													1235 hyperlink (vínculo) Blueprint managed Value: https://dashboard.render.com/blueprint/exs-dceqchl9el5s73bjack0
+														1236 image (gráfico)
+												1237 button (botón) Connect
+												1238 button (botón) Manual Deploy
+												1239 text (texto) Service ID
+												1240 text (texto) :
+												1241 group (grupo) Service ID:
+													1242 text (texto) srv-dceqcuek1f9s73b5ogug
+													1243 button (botón) Copy
+												1244 image (gráfico) GitHub
+												1245 hyperlink (vínculo) Olenka1881 / examen-final-arquitectura-software-2026 main Value: https://github.com/Olenka1881/examen-final-arquitectura-software-2026/tree/main
+												1246 hyperlink (vínculo) Last successfully deployed commit Value: https://github.com/Olenka1881/examen-final-arquitectura-software-2026/commit/9d3996fbd419724dcfc3b680fb3a0760cb3fe29f
+													1247 image (gráfico)
+												1248 hyperlink (vínculo) Live Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys/dep-dceqjt59fdbs73fvel50
+												1249 group (grupo) Copy
+													1250 hyperlink (vínculo) https://olenka-ef-soporte.onrender.com Value: https://olenka-ef-soporte.onrender.com/
+													1251 button (botón) Copy
+											1252 group (principal)
+												1253 text (alerta)
+													1254 text (texto) Your free instance will spin down with inactivity, which can delay requests by 50 seconds or more.
+													1255 hyperlink (vínculo) Upgrade now Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/plan
+												1256 text field (editar) (settable, string) Search deploys and commits Description: Search deploys and commits
+												1257 text (título) DEPLOY 2 deploys
+													1258 group (grupo) 2 deploys
+												1259 list (lista)
+													1260 list item (elemento de lista) DeploySeparar observadores y aplicar formato al código JavaTRIGGERManualDURATION2m 44s9d3996fDeployed4m agobyyou
+														1261 hyperlink (vínculo) Live Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys/dep-dceqjt59fdbs73fvel50
+															1262 image (gráfico) Live
+														1263 hyperlink (vínculo) Deploy Separar observadores y aplicar formato al código Java TRIGGER Manual DURATION 2m 44s Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys/dep-dceqjt59fdbs73fvel50
+															1264 list (lista)
+																1265 list item (término) Deploy
+																1266 list item (término) TRIGGER
+																1267 list item (término) DURATION
+																1268 text (time)
+														1269 hyperlink (vínculo) 9d3996f Value: https://github.com/Olenka1881/examen-final-arquitectura-software-2026/commit/9d3996fbd419724dcfc3b680fb3a0760cb3fe29f
+														1270 button (botón) 4m ago
+															1271 text (time)
+													1272 list item (elemento de lista) DeployImplementar ejercicios 1 a 4 con PostgreSQL y 45 pruebasTRIGGERBlueprintDURATION4m 6s35da079Deployed19m agoRollback
+														1273 hyperlink (vínculo) Deploy succeeded Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys/dep-dceqcumk1f9s73b5oj5g
+															1274 image (gráfico) Deploy succeeded
+														1275 hyperlink (vínculo) Deploy Implementar ejercicios 1 a 4 con PostgreSQL y 45 pruebas TRIGGER Blueprint DURATION 4m 6s Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys/dep-dceqcumk1f9s73b5oj5g
+															1276 list (lista)
+																1277 list item (término) Deploy
+																1278 list item (término) TRIGGER
+																1279 list item (término) DURATION
+																1280 text (time)
+														1281 hyperlink (vínculo) 35da079 Value: https://github.com/Olenka1881/examen-final-arquitectura-software-2026/commit/35da0794882415e0aa85c494c59fdc50e9c407aa
+														1282 button (botón) 19m ago
+															1283 text (time)
+														1284 hyperlink (vínculo) Rollback Value: https://dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug/deploys/dep-dceqcumk1f9s73b5oj5g/rollback
+															1285 image (gráfico)
+										1286 group (grupo)
+										1287 group (grupo)
+							177 pane (región)
+						178 pane (región)
+							179 pane (región)
+								180 button (botón) Búsqueda de pestañas
+							181 pane (región) ID: view_21
+								182 tab (tabulación)
+									183 tab item (elemento de la pestaña) (selectable) Archivo ID: view_20
+									184 tab item (elemento de la pestaña) (selectable) Word a Markdown | CloudConvert ID: view_20
+									185 tab item (elemento de la pestaña) (selectable) Render | The cloud for builders ID: view_20
+									186 tab item (elemento de la pestaña) (selectable) olenka-ef-soporte ・ Web Service ・ Render Dashboard ID: view_20
+										187 button (botón) Cerrar
+								188 pane (región)
+							189 button (botón) Nueva pestaña
+							190 pane (región)
+						191 pane (región)
+
+Selected text: ```
+dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug
+```
+
+Note: Pay special attention to the content selected by the user. If the user asks a question or refers to the content they are looking at on-screen, they might be referring to the selected content (but they might be referring to something else that's visible, too).
+
+Focused element: 17 text field (editar) (settable, string) Barra de direcciones y de búsqueda Description: Pregúntale a Google o escribe una URL Value: dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug ID: view_1012
+
+Selected text: dashboard.render.com/web/srv-dceqcuek1f9s73b5ogug
+
+Document text:
+￼
+￼
+O
+Olenka's workspace
+Projects
+olenka-ef-soporteole…
+Switch Service
+Deploys
+Switch page
+Search
+CTRL
++
+K
+New
+Upgrade
+￼
+Account menu
+Resize sidebar
+Dashboard
+olenka-ef-soporte
+Deploys
+Settings
+MONITOR
+Events
+Logs
+Metrics
+MANAGE
+Compute
+Environment
+Shell
+￼
+Previews
+Disk
+￼
+One-Off Jobs
+￼
+2 / 2
+Show promo 1: Workflows are now GA
+Show promo 2: Introducing Sandboxes
+Previous promo
+Next promo
+Dismiss promo
+Introducing Sandboxes
+An isolated computer for every agent, with state that persists.
+Try Sandboxes
+￼
+￼
+Changelog
+Status
+Collapse
+WEB SERVICE
+olenka-ef-soporte
+Docker
+Free
+Upgrade your instance
+￼
+￼
+Blueprint managed
+Connect
+Manual Deploy
+Service ID:
+srv-dceqcuek1f9s73b5ogug
+Copy
+￼
+Olenka1881 / examen-final-arquitectura-software-2026examen-final-arquitectura-software-20…
+mainma…
+￼
+9d3996f
+Live
+https://olenka-ef-soporte.onrender.com
+Copy
+Your free instance will spin down with inactivity, which can delay requests by 50 seconds or more.
+Upgrade now
+￼
+DEPLOY
+2
+￼
+Deploy
+Separar observadores y aplicar formato al código Java
+TRIGGER
+Manual
+DURATION
+2m 44s
+9d3996f
+Deployed
+4m ago
+by
+you
+￼
+Deploy
+Implementar ejercicios 1 a 4 con PostgreSQL y 45 pruebas
+TRIGGER
+Blueprint
+DURATION
+4m 6s
+35da079
+Deployed
+19m ago
+￼
+Rollback
+￼
+￼
+￼
+￼

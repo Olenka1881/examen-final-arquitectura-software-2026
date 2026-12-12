@@ -1,0 +1,10 @@
+{
+  "web": "https://olenka-ef-soporte.onrender.com",
+  "api": "https://olenka-ef-soporte.onrender.com/api",
+  "repositorio": "https://github.com/Olenka1881/examen-final-arquitectura-software-2026",
+  "commit_codigo": "9d3996fbd419724dcfc3b680fb3a0760cb3fe29f",
+  "estado_observado": "Live",
+  "deploy_id": "dep-dceqjt59fdbs73fvel50",
+  "reinicio_verificado": true,
+  "jar_sha256": "2f613eaf4a6a99fa4f2b8d9780871d4e276c67f605191bd920faa1504974c40c"
+}

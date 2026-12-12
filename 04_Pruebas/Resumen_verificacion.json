@@ -1,0 +1,52 @@
+{
+  "junit": [
+    [
+      "CalculadoraTest",
+      "14",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "WorkflowTest",
+      "14",
+      "0",
+      "0",
+      "0"
+    ],
+    [
+      "IntegrationTest",
+      "17",
+      "0",
+      "0",
+      "0"
+    ]
+  ],
+  "postman_local": {
+    "peticiones": {
+      "total": 14,
+      "pending": 0,
+      "failed": 0
+    },
+    "aserciones": {
+      "total": 22,
+      "pending": 0,
+      "failed": 0
+    },
+    "fallos": 0
+  },
+  "postman_produccion": {
+    "peticiones": {
+      "total": 14,
+      "pending": 0,
+      "failed": 0
+    },
+    "aserciones": {
+      "total": 22,
+      "pending": 0,
+      "failed": 0
+    },
+    "fallos": 0
+  },
+  "reinicio_produccion_verificado": true
+}

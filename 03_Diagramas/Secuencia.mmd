@@ -1,0 +1,24 @@
+sequenceDiagram
+actor Usuario
+participant API as ApiController
+participant S as SolicitudService
+participant W as Workflow / Registrada
+participant E as EventPublisher
+participant A as AuditoriaObserver
+participant DB as PostgreSQL
+participant C as ClienteObserver
+participant N as LegacyAdapter / Legacy
+Usuario->>API: PATCH estado ASIGNADA, version 0, tecnico 1
+API->>S: transicionar(id, DTO) [TX]
+S->>DB: SELECT y validar version / tecnico
+S->>W: ejecutar(Contexto, Orden)
+W->>E: Evento UUID, anterior, nuevo, fecha
+W-->>S: Cambio ASIGNADA
+S->>DB: UPDATE ... WHERE version=0
+E->>A: BEFORE_COMMIT
+A->>DB: INSERT HistorialEstado
+DB-->>S: COMMIT estado e historial
+E->>C: AFTER_COMMIT
+C->>N: notificar() / enviar()
+S-->>API: SolicitudView version 1
+API-->>Usuario: 200

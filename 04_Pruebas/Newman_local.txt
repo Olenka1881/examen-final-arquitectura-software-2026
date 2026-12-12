@@ -1,0 +1,89 @@
+(node:18456) [DEP0176] DeprecationWarning: fs.F_OK is deprecated, use fs.constants.F_OK instead
+(Use `node --trace-deprecation ...` to show where the warning was created)
+newman
+
+EF Olenka - API y MVC
+
+→ 01 - Clientes disponibles
+  GET http://localhost:8080/api/clientes [200 OK, 1.44kB, 78ms]
+  √  HTTP 200
+
+→ 02 - Técnico compatible activo
+  GET http://localhost:8080/api/tecnicos [200 OK, 588B, 14ms]
+  √  HTTP 200
+
+→ 03 - Creación válida
+  POST http://localhost:8080/api/solicitudes [201 Created, 578B, 279ms]
+  √  HTTP 201
+  √  Costo calculado y estado inicial
+
+→ 04 - Misma clave mismo contenido
+  POST http://localhost:8080/api/solicitudes [200 OK, 570B, 23ms]
+  √  HTTP 200
+  √  Mismo ID
+
+→ 05 - Misma clave otro contenido
+  POST http://localhost:8080/api/solicitudes [409 Conflict, 287B, 18ms]
+  √  HTTP 409
+
+→ 06 - Cantidad inválida
+  POST http://localhost:8080/api/solicitudes [400 Bad Request, 278B, 37ms]
+  √  HTTP 400
+
+→ 07 - ID inexistente
+  GET http://localhost:8080/api/solicitudes/999999999 [404 Not Found, 272B, 11ms]
+  √  HTTP 404
+  √  Error normalizado
+
+→ 08 - Transición válida
+  PATCH http://localhost:8080/api/solicitudes/61/estado [200 OK, 574B, 45ms]
+  √  HTTP 200
+  √  Asignada versión 1
+
+→ 09 - Salto inválido
+  PATCH http://localhost:8080/api/solicitudes/61/estado [409 Conflict, 293B, 12ms]
+  √  HTTP 409
+
+→ 10 - Versión obsoleta
+  PATCH http://localhost:8080/api/solicitudes/61/estado [409 Conflict, 291B, 11ms]
+  √  HTTP 409
+
+→ 11 - Filtros combinados y paginación
+  GET http://localhost:8080/api/solicitudes?estado=ASIGNADA&prioridad=CRITICA&clienteId=1&tecnicoId=1&page=0&size=10 [200 OK, 642B, 33ms]
+  √  HTTP 200
+  √  Todos cumplen filtros
+
+→ 12 - Historial sin eventos rechazados
+  GET http://localhost:8080/api/solicitudes/61/historial [200 OK, 569B, 21ms]
+  √  HTTP 200
+  √  Registro y una sola transición
+
+→ 13 - Dashboard
+  GET http://localhost:8080/api/dashboard [200 OK, 692B, 45ms]
+  √  HTTP 200
+  √  Indicadores dinámicos
+
+→ 14 - Registro API visible en la web
+  GET http://localhost:8080/solicitudes/61 [200 OK, 2.28kB, 397ms]
+  √  HTTP 200
+  √  Registro visible en Thymeleaf
+
+┌─────────────────────────┬────────────────────┬───────────────────┐
+│                         │           executed │            failed │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│              iterations │                  1 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│                requests │                 14 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│            test-scripts │                 14 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│      prerequest-scripts │                  0 │                 0 │
+├─────────────────────────┼────────────────────┼───────────────────┤
+│              assertions │                 22 │                 0 │
+├─────────────────────────┴────────────────────┴───────────────────┤
+│ total run duration: 2.1s                                         │
+├──────────────────────────────────────────────────────────────────┤
+│ total data received: 7.02kB (approx)                             │
+├──────────────────────────────────────────────────────────────────┤
+│ average response time: 73ms [min: 11ms, max: 397ms, s.d.: 111ms] │
+└──────────────────────────────────────────────────────────────────┘

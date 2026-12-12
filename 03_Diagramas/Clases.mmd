@@ -1,0 +1,29 @@
+classDiagram
+class Notificador {<<interface>>
++notificar(destino,mensaje)}
+class LegacyAdapter
+class NotificadorLegacy {+enviar(destino,texto)}
+Notificador <|.. LegacyAdapter
+LegacyAdapter --> NotificadorLegacy
+ClienteObserver --> Notificador
+class EstadoSolicitud {<<interface>>
++pasar(Contexto,Orden) Cambio}
+EstadoSolicitud <|.. Registrada
+EstadoSolicitud <|.. Asignada
+EstadoSolicitud <|.. EnAtencion
+EstadoSolicitud <|.. EnEspera
+EstadoSolicitud <|.. Terminal
+Workflow --> EstadoSolicitud
+Workflow --> ApplicationEventPublisher
+ApplicationEventPublisher --> AuditoriaObserver : BEFORE_COMMIT
+ApplicationEventPublisher --> ClienteObserver : AFTER_COMMIT
+ApiController --> SolicitudService
+WebController --> SolicitudService
+SolicitudService --> Workflow
+SolicitudService --> Calculadora
+SolicitudService --> SolicitudRepository
+AuditoriaObserver --> HistorialRepository
+Cliente "1" <-- "0..*" Solicitud
+Tecnico "0..1" <-- "0..*" Solicitud
+Solicitud "1" <-- "0..*" HistorialEstado
+Solicitud "1" <-- "0..1" Idempotencia

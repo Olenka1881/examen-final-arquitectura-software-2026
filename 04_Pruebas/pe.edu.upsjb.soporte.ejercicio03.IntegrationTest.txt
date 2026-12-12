@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: pe.edu.upsjb.soporte.ejercicio03.IntegrationTest
+-------------------------------------------------------------------------------
+Tests run: 17, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 14.23 s -- in pe.edu.upsjb.soporte.ejercicio03.IntegrationTest

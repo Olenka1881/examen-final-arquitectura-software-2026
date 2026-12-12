@@ -1,0 +1,30 @@
+{
+  "fecha": "2026-12-12T20:15:36.490161+00:00",
+  "url": "https://olenka-ef-soporte.onrender.com/api/solicitudes",
+  "http": 200,
+  "respuesta": {
+    "id": 61,
+    "codigo": "SOL-67854234-c8a5-469b-98b7-6cce5d118da5",
+    "clienteId": 1,
+    "cliente": "Ana Torres",
+    "tecnicoId": 1,
+    "tecnico": "Lucia Perez",
+    "tipo": "SOFTWARE",
+    "equipos": 3,
+    "prioridad": "CRITICA",
+    "costoTotal": 223.9,
+    "estado": "ASIGNADA",
+    "fechaRegistro": "2026-12-12T20:09:57.701452Z",
+    "version": 1,
+    "desglose": {
+      "tarifaEquipos": 180,
+      "descuentoVolumen": 18.0,
+      "descuentoCorporativo": 8.1,
+      "recargoUrgencia": 70,
+      "total": 223.9
+    }
+  },
+  "total_antes": 61,
+  "total_despues": 61,
+  "misma_clave_postman_inicial": true
+}
